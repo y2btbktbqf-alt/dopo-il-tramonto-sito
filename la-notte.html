@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La notte · Dopo il tramonto</title>
+<meta name="description" content="Il buio, la casa e i ritmi naturali: come la notte cambia il modo in cui abitiamo i luoghi.">
+<meta name="theme-color" content="#112643">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23112643'/%3E%3Ctext x='8' y='24' font-family='Georgia' font-size='22' fill='%23f1c74e'%3ED%3C/text%3E%3Ccircle cx='25' cy='8' r='2.4' fill='%23f1c74e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Dopo il tramonto, inizio"><span class="brand__mark" aria-hidden="true">D</span><span class="brand__name">Dopo il tramonto</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-principale" aria-label="Apri il menu"><span></span></button>
+    <nav class="nav" id="nav-principale" aria-label="Principale"><ul><li><a href="index.html">Inizio</a></li><li><a href="la-notte.html" aria-current="page">La notte</a></li><li><a href="la-luce.html">La luce</a></li><li><a href="vita-notturna.html">Vita notturna</a></li><li><a href="quando-finisce-la-notte.html">Quando finisce la notte?</a></li></ul></nav>
+  </div>
+</header>
+
+<main id="contenuto">
+<section class="hero ">
+  <div class="hero__media"><img src="img/notte-hero.jpg" alt="Un albero spoglio sulla riva del mare sotto la luna" fetchpriority="high"></div>
+  <div class="wrap">
+    <p class="eyebrow eyebrow--gold">Il buio - La casa - Ritmi naturali</p>
+    <h1 class="hero__title">La <em>notte</em></h1>
+    <p class="hero__text">Un tempo diverso, in cui il buio ridisegna lo spazio, la casa diventa rifugio e la natura segue i propri ritmi.</p>
+  </div>
+</section>
+
+<section class="section section--beige intro">
+  <div class="wrap">
+    <p class="eyebrow">Non solo assenza di luce</p>
+    <div class="split">
+      <div><h2 class="h2 ">La notte cambia il modo in cui<br><b>percepiamo e abitiamo i luoghi.</b></h2></div>
+      <p class="split__aside">Gesti, sensazioni e ritmi seguono un’altra scansione: più raccolta in casa, più silenziosa all’aperto, diversa per ogni essere vivente.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--beige-2" style="padding-bottom:112px">
+  <div class="wrap">
+    <p class="eyebrow">Dentro la notte</p>
+    <div class="cards">
+      <button class="card reveal" data-delay="0" type="button" data-open="m-buio" aria-haspopup="dialog">
+        <span class="card__img"><img src="img/notte-buio.jpg" alt="Una strada di campagna al buio" loading="lazy"></span>
+        <span class="card__body">
+          <span class="card__title">Il buio</span>
+          <span class="card__foot"><span class="card__text">Quando la luce diminuisce,<br>lo sguardo si abitua e altri<br>indizi aiutano a orientarsi.</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></span>
+        </span>
+      </button>
+      <button class="card reveal" data-delay="90" type="button" data-open="m-casa" aria-haspopup="dialog">
+        <span class="card__img"><img src="img/notte-casa.jpg" alt="Una casa con le finestre illuminate di notte" loading="lazy"></span>
+        <span class="card__body">
+          <span class="card__title">La casa</span>
+          <span class="card__foot"><span class="card__text">Dalla candela<br>al LED.</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></span>
+        </span>
+      </button>
+      <button class="card reveal" data-delay="180" type="button" data-open="m-ritmi" aria-haspopup="dialog">
+        <span class="card__img"><img src="img/notte-ritmi.jpg" alt="Un prato al tramonto con un albero e degli uccelli" loading="lazy"></span>
+        <span class="card__body">
+          <span class="card__title">Ritmi naturali</span>
+          <span class="card__foot"><span class="card__text">Strade, locali, lavoro,<br>spostamenti, divertimento.</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></span>
+        </span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="section--navy closing glow">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--gold">Lasciare spazio al buio</p>
+    <h2 class="h2 h2--sm" style="font-size:clamp(28px,2.4vw,34px)">Il buio è parte <b>del paesaggio.</b></h2>
+    <p class="lead">Non riempie soltanto lo spazio: lo rende percepibile in modo diverso.</p>
+  </div>
+</section>
+
+<dialog class="modal" id="m-buio" aria-labelledby="m-buio-t">
+  <div class="modal__inner">
+    <div class="modal__head">
+      <h2 class="modal__title" id="m-buio-t">Il <span>buio</span></h2>
+      <button class="modal__close" type="button" data-close aria-label="Chiudi"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M7 7l26 26M33 7L7 33"/></svg></button>
+    </div>
+    <hr class="modal__rule">
+    <p class="modal__text">Il buio modifica ciò che vediamo e il modo in cui ci muoviamo. Quando la luce diminuisce, i contorni diventano meno chiari e i nostri sensi si fanno più attenti a suoni, ombre e piccoli movimenti. Per questo il buio può essere percepito come qualcosa di misterioso o inquietante; allo stesso tempo, può offrire silenzio e tranquillità, allontanandoci dal ritmo intenso del giorno. Non è quindi soltanto assenza di luce: è una condizione che cambia la nostra esperienza degli spazi e il rapporto con ciò che ci circonda.</p>
+  </div>
+</dialog>
+<dialog class="modal" id="m-casa" aria-labelledby="m-casa-t">
+  <div class="modal__inner">
+    <div class="modal__head">
+      <h2 class="modal__title" id="m-casa-t">La <span>casa</span></h2>
+      <button class="modal__close" type="button" data-close aria-label="Chiudi"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M7 7l26 26M33 7L7 33"/></svg></button>
+    </div>
+    <hr class="modal__rule">
+    <p class="modal__text">Durante la notte, la casa assume un’atmosfera diversa. Una luce soffusa può rendere una stanza più tranquilla e accogliente, mentre una luce intensa aiuta a svolgere attività pratiche. Lampade, abat-jour e candele costruiscono piccoli spazi di comfort, separando l’ambiente domestico dall’oscurità esterna. Anche gli schermi, però, sono diventati una presenza costante nelle ore serali: illuminano le stanze e accompagnano il tempo libero, ma possono rendere più difficile rilassarsi e prepararsi al sonno.</p>
+  </div>
+</dialog>
+<dialog class="modal" id="m-ritmi" aria-labelledby="m-ritmi-t">
+  <div class="modal__inner">
+    <div class="modal__head">
+      <h2 class="modal__title" id="m-ritmi-t">Ritmi <span>naturali</span></h2>
+      <button class="modal__close" type="button" data-close aria-label="Chiudi"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M7 7l26 26M33 7L7 33"/></svg></button>
+    </div>
+    <hr class="modal__rule">
+    <p class="modal__text">Durante la notte, la casa assume un’atmosfera diversa. Una luce soffusa può rendere una stanza più tranquilla e accogliente, mentre una luce intensa aiuta a svolgere attività pratiche. Lampade, abat-jour e candele costruiscono piccoli spazi di comfort, separando l’ambiente domestico dall’oscurità esterna. Anche gli schermi, però, sono diventati una presenza costante nelle ore serali: illuminano le stanze e accompagnano il tempo libero, ma possono rendere più difficile rilassarsi e prepararsi al sonno.</p>
+  </div>
+</dialog>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Dopo il tramonto, inizio"><span class="brand__mark" aria-hidden="true">D</span><span class="brand__name">Dopo il tramonto</span></a>
+    <nav class="nav" aria-label="Piè di pagina"><ul><li><a href="index.html">Inizio</a></li><li><a href="la-notte.html" aria-current="page">La notte</a></li><li><a href="la-luce.html">La luce</a></li><li><a href="vita-notturna.html">Vita notturna</a></li><li><a href="quando-finisce-la-notte.html">Quando finisce la notte?</a></li></ul></nav>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
